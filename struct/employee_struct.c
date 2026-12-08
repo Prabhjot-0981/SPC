@@ -21,13 +21,13 @@ int main(){
         scanf("%d %s %s",&E[i].ID,&E[i].Name,&E[i].Designation);
     }
     for( j=0;j<m;j++){
-        scanf("%d %s %f %f",&e[i].id,&e[i].name,&e[i].Basic,&e[i].DA);
+        scanf("%d %s %f %f",&e[j].id,&e[j].name,&e[j].Basic,&e[j].DA);
     }
     for(i=0;i<n;i++){
-        printf("%d %s %s",E[i].ID,E[i].Name,E[i].Designation);
+        printf("%d %s %s\n",E[i].ID,E[i].Name,E[i].Designation);
     }
     for(j=0;j<m;j++){
-        scanf("%d %s %f %f",e[i].id,e[i].name,e[i].Basic,e[i].DA);
+        printf("%d %s %f %f\n",e[j].id,e[j].name,e[j].Basic,e[j].DA);
 
     }
 }
