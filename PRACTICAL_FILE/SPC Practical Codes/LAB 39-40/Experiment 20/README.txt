@@ -1,0 +1,2 @@
+User-defined functions are written by the programmer with a return type, a name and a parameter list. The factorial of n is n × (n-1) × ... × 1 (with 0! = 1) and is calculated with a loop; a number is prime if it has no divisor between 2 and √n.
+Call by value copies the arguments, so changes inside the function do not affect the originals. To swap two variables, their addresses are passed (call by reference) using pointers: the function receives int *x and int *y and works on *x and *y.

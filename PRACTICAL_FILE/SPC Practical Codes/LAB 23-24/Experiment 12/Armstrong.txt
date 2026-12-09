@@ -1,0 +1,2 @@
+An Armstrong number is a number that is equal to the sum of its own digits, each raised to the power of the number of digits. For example, 153 = 1³ + 5³ + 3³ = 153.
+The for loop (initialisation; condition; update) is used to count the digits and to extract them one by one: the remainder operator (% 10) gives the last digit and integer division (/ 10) removes it. A nested for loop calculates the power of each digit.

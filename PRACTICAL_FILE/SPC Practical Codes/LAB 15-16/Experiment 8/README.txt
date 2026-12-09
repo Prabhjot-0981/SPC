@@ -1,0 +1,2 @@
+The ternary (conditional) operator ?: is a short form of if-else with the syntax condition ? value_if_true : value_if_false. Ternary operators can be nested to compare three numbers.
+Type casting converts a value from one data type to another. Implicit conversion is done automatically by the compiler, whereas explicit casting is written as (type)expression. A char is stored as its ASCII code, so it can be cast to int and back, and casting a float to int truncates the fractional part.

@@ -1,0 +1,2 @@
+Array of structure: emp[5] is an array whose every element is a structure variable, so it holds the complete records of five employees. Array within structure: the members name[30] and salary[3] are arrays declared inside the structure (the name is a character array and salary stores the salary of the last three months).
+Members are accessed with the dot operator and indices, for example emp[i].salary[j]. Nested loops read the data of all employees and display it in a table together with the total salary.

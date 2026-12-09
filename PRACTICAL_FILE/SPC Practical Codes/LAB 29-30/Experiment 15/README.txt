@@ -1,0 +1,2 @@
+In a switch statement several case labels can share one block of statements, so the cases a, e, i, o and u all print "vowel". The functions tolower() and isalpha() from <ctype.h> make the program work for both upper-case and lower-case letters and reject non-alphabets.
+A switch cannot test a range such as num > 0, so the relational expression (num > 0) - (num < 0) is used: it evaluates to 1 for a positive number, -1 for a negative number and 0 for zero

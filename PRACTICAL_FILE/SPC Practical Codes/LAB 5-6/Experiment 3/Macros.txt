@@ -1,0 +1,2 @@
+Preprocessor directives are lines beginning with # that are processed before compilation. #include inserts the contents of a header file, #define creates symbolic constants and function-like macros (macro arguments are written inside brackets to avoid operator-precedence errors), and #if ... #endif performs conditional compilation.
+Comments are removed during preprocessing, so any code placed inside // or /* */ is never compiled or executed.

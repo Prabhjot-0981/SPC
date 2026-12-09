@@ -1,0 +1,3 @@
+A variable is a named memory location, and its data type (int, float, double, char) decides what it can store. Constants cannot be changed after they are defined: they are created with the const keyword or with #define.
+Naming rules: an identifier may contain letters, digits and underscores, cannot start with a digit, cannot be a keyword, and is case-sensitive. Common conventions are snake_case, camelCase and UPPER_CASE (for constants).
+Scope: a global variable (declared outside all functions) is visible throughout the file, while a local variable exists only inside the block { } where it is declared. An inner variable with the same name hides (shadows) the outer one.

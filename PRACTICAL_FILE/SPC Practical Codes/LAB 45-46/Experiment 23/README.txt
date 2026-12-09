@@ -1,0 +1,2 @@
+To find duplicates, every element is compared with the elements that follow it using nested loops. An element that has already been counted earlier in the array is skipped, so each duplicate value is reported only once together with the number of times it occurs.
+This method needs no extra array, and its time complexity is O(n²). A flag variable (found) records whether any duplicate exists, so that a suitable message can be displayed otherwise.

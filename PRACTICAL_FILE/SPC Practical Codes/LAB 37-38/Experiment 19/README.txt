@@ -1,0 +1,2 @@
+A function is a named block of code that performs one task. It has a declaration (prototype), a definition and a call, and it may return a value. Using functions makes the program modular and avoids repeating code.
+A prime number is greater than 1 and has no divisor other than 1 and itself. The function isPrime() checks divisors only up to √n (the condition i * i <= n) and returns 1 for a prime number or 0 otherwise. A second function calls it for every number of the interval.

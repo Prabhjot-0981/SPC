@@ -1,0 +1,2 @@
+Basic data types are char, int, float and double. Type modifiers (signed, unsigned, short, long) change the size or range of a type. The sizeof operator gives the size of a type in bytes, and <limits.h> provides the minimum and maximum values of the integer types.
+Sizes depend on the compiler and platform (for example, long is 4 bytes with MinGW on Windows and 8 bytes on 64-bit Linux). An unsigned variable wraps around when it overflows. Dividing two integers discards the fractional part, so one operand must be cast to float for real division.

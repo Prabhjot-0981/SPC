@@ -1,0 +1,2 @@
+Decision-making statements: if-else executes one of two blocks depending on a condition, and an else-if ladder tests several conditions from top to bottom, executing only the first block whose condition is true.
+The switch-case statement selects one of many blocks by matching the value of an int or char expression with case labels. break prevents execution from falling through to the next case, and default handles values that match no case.

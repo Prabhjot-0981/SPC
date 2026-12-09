@@ -1,0 +1,2 @@
+Arithmetic operators (+ - * / %) perform calculations. Relational operators (== != > < >= <=) compare two values and give 1 (true) or 0 (false). Logical operators (&& || !) combine conditions. Assignment operators (= += -= *= /= %=) store values in variables.
+The increment (++) and decrement (--) operators add or subtract 1: in prefix form the value changes before it is used, in postfix form after it is used. Bitwise operators (& | ^ ~ << >>) work on the individual bits of integers; for example 12 = 1100 and 5 = 0101 in binary.

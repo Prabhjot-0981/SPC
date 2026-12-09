@@ -1,0 +1,2 @@
+An array is a collection of elements of the same type stored in contiguous memory locations and accessed with an index that starts from 0. A for loop is used to read the elements and to find the total, the average, the highest and the lowest value.
+A two-dimensional array stores data in rows and columns and is accessed as a[row][column]. Two matrices of the same order are added element by element: sum[i][j] = A[i][j] + B[i][j], using nested for loops.

@@ -1,0 +1,2 @@
+Mathematical formulas are converted into C expressions using operators and the standard library. The sqrt() function from <math.h> returns the square root (on Linux/Unix the program is linked with the -lm option).
+In the formula S = ut + 1/2at² the fraction must be written as 0.5, because 1/2 is integer division and gives 0. Variables are declared as double and read with the %lf format specifier. Operator precedence decides the order of evaluation, so * is performed before +.

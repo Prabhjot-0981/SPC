@@ -1,0 +1,2 @@
+Structure of a C program: a header file is included with #include <stdio.h>, and execution always begins from the main() function. Every statement ends with a semicolon, and return 0 tells the operating system that the program finished successfully.
+Comments are ignored by the compiler: // is used for a single-line comment and /* ... */ for a multi-line comment. The printf() function prints text on the screen, and escape sequences such as \n (new line), \t (tab), \" (double quote) and \\ (backslash) control how the text is displayed.

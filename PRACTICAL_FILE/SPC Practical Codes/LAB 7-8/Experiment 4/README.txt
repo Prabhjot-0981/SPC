@@ -1,0 +1,2 @@
+Input and output in C: scanf() reads values from the keyboard (the address-of operator & is needed for numeric variables), and printf() prints formatted output using format specifiers such as %s, %d and %f.
+A string is stored in a character array, and the format %[^\n] reads a full line including spaces. Width and precision options such as %-12s and %.2f align the output into neat columns. Total and percentage are calculated with arithmetic operators.
