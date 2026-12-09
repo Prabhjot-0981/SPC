@@ -18,10 +18,10 @@ int main(){
     struct employee e[m]; 
     
     for( i=0;i<n;i++){
-        scanf("%d %s %s",&E[i].ID,&E[i].Name,&E[i].Designation);
+        scanf("%d %s %s",&E[i].ID,E[i].Name,E[i].Designation);
     }
     for( j=0;j<m;j++){
-        scanf("%d %s %f %f",&e[j].id,&e[j].name,&e[j].Basic,&e[j].DA);
+        scanf("%d %s %f %f",&e[j].id,e[j].name,&e[j].Basic,&e[j].DA);
     }
     for(i=0;i<n;i++){
         printf("%d %s %s\n",E[i].ID,E[i].Name,E[i].Designation);
