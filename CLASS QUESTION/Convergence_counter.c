@@ -37,5 +37,5 @@ int main(){
             n=descending-ascending;
             counter++;
     }//while loop ends here
-    printf("%d",counter);   
+    printf("%d",counter);  //code ends here
 }
